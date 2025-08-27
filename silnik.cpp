@@ -46,7 +46,7 @@ int Silnik::IloscSasiadow(int x, int y) {
 
 bool Silnik::PodejmijDecyzje(bool zyje,int sasiedzi){
     if ((zyje == true && (sasiedzi==2||sasiedzi==3)) || (zyje == false && sasiedzi == 3)) {return true;}
-    else if((zyje == true && (sasiedzi!=2||sasiedzi!=3)) || (zyje == false && sasiedzi != 3)){return false;}
+    else {return false;}
 }
 
 void Silnik::WstawTmp(bool pole,int i, int j){

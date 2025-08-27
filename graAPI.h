@@ -9,7 +9,7 @@ class GraApi : public Gra {
 
 public:
     GraApi() {};
-    ~GraApi();
+    ~GraApi() {};
     void View();
 };
 #endif //GRAAPI_H
